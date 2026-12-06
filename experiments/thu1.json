@@ -1,0 +1,10 @@
+{
+  "note": "Trộn 30 ảnh thật với 200 ảnh synthetic, không augmentation, xem AP50 thật tăng bao nhiêu so với real_only.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

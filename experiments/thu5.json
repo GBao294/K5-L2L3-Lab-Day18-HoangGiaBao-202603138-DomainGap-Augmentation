@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp các thay đổi có ích: lặp ảnh thật 3 lần, 100 ảnh synthetic, augmentation đơn giản và nâng cao cùng lúc.",
+  "real": 3,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.3, "hsv_s": 0.5, "hsv_v": 0.5, "scale": 0.3, "translate": 0.1, "mosaic": 1, "mixup": 0.1},
+  "offline": {"copies": 1, "paste_person": 3, "paste_car": 2},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

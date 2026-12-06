@@ -1,0 +1,86 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Trộn 100 ảnh synthetic như thu2 nhưng thêm augmentation nâng cao: mosaic, mixup và dán vật thể từ simulator.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "mosaic": 1,
+      "mixup": 0.1
+    },
+    "offline": {
+      "copies": 1,
+      "paste_person": 3,
+      "paste_car": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 130
+  },
+  "device": "0",
+  "train_seconds": 264,
+  "labels": "d67aa7f03d10",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 33,
+        "tp": 14,
+        "fp": 7,
+        "ap50": 53.0,
+        "recall": 42.4,
+        "precision": 66.7
+      },
+      "car": {
+        "support": 110,
+        "tp": 63,
+        "fp": 10,
+        "ap50": 66.1,
+        "recall": 57.3,
+        "precision": 86.3
+      },
+      "all": {
+        "support": 143,
+        "tp": 77,
+        "fp": 17,
+        "ap50": 59.5,
+        "recall": 53.8,
+        "precision": 81.9
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

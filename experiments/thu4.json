@@ -1,0 +1,10 @@
+{
+  "note": "Trộn 100 ảnh synthetic như thu2 nhưng thêm augmentation nâng cao: mosaic, mixup và dán vật thể từ simulator.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"mosaic": 1, "mixup": 0.1},
+  "offline": {"copies": 1, "paste_person": 3, "paste_car": 2},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
